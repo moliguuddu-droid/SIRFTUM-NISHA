@@ -1,0 +1,8 @@
+{
+  "appId": "com.sirftum.nisha142",
+  "appName": "SIRFTUM NISHA",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
